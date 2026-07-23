@@ -1,0 +1,29 @@
+src/core/request/request-handler.ts
+  s_d774a2a5d100eb::t_ecd3c4af9aba30 217-220
+  s_d774a2a5d100eb::t_ee2e88dd3729ed 215-216,221-222,230
+  s_e8f4fb578295bf::t_7a88c00836f302 223-229,231
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.15",
+  "base_commit_sha": "5ab2723251c327c859c702c2f152cf8a61ff09a9",
+  "prompts": {},
+  "sessions": {
+    "s_d774a2a5d100eb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ses_0e5150347ffe5r8gycJqM4zH1u",
+        "model": "unknown"
+      },
+      "human_author": "leecoder <leecoder@aol.com>"
+    },
+    "s_e8f4fb578295bf": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_0e5150347ffe5r8gycJqM4zH1u",
+        "model": "claude-opus-4-6"
+      },
+      "human_author": "leecoder <leecoder@aol.com>"
+    }
+  }
+}
